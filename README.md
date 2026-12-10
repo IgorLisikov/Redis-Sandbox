@@ -13,13 +13,13 @@ Topics covered:
 
 ## Setting up redis container
 
-Run Redis Stack Server in a terminal:
+Run redis-stack-server container:
 
 ```shell
 docker run -d --name redis-stack-server -p 6379:6379 redis/redis-stack-server:latest
 ```
 
-The Redis Stack Server image provides the Redis server and modules used by this project, including RediSearch. The app connects to Redis at `localhost:6379` by default.
+The redis-stack-server image provides the Redis server and modules used by this project, including RediSearch. The app connects to Redis at `localhost:6379` by default.
 
 To connect to your local Redis server and execute commands through the Redis CLI, run:
 
