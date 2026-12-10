@@ -1,4 +1,4 @@
-# Redis Sanbox
+# Redis Sandbox
 
 ## About this app
 
